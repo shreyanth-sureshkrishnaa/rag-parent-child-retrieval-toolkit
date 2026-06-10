@@ -1,0 +1,126 @@
+[
+  {
+    "question": "What is the core motivation for replacing recurrence with attention in sequence modeling?",
+    "expected_source": "AttentionIsAllYouNeed.pdf",
+    "expected_keywords": [
+      "recurrence",
+      "sequential",
+      "parallelization",
+      "attention"
+    ]
+  },
+  {
+    "question": "How do queries, keys and values work in the attention mechanism?",
+    "expected_source": "AttentionIsAllYouNeed.pdf",
+    "expected_keywords": [
+      "query",
+      "key",
+      "value",
+      "dot product",
+      "softmax"
+    ]
+  },
+  {
+    "question": "What is multi-head attention and why is it used?",
+    "expected_source": "AttentionIsAllYouNeed.pdf",
+    "expected_keywords": [
+      "multi-head",
+      "subspaces",
+      "jointly",
+      "different positions"
+    ]
+  },
+  {
+    "question": "What does BERT stand for and what is its pretraining objective?",
+    "expected_source": "BERT-arxiv.pdf",
+    "expected_keywords": [
+      "Bidirectional",
+      "Encoder",
+      "Representations",
+      "masked",
+      "pretraining"
+    ]
+  },
+  {
+    "question": "How does BERT differ from previous language model pretraining approaches?",
+    "expected_source": "BERT-arxiv.pdf",
+    "expected_keywords": [
+      "bidirectional",
+      "left-to-right",
+      "unidirectional",
+      "context"
+    ]
+  },
+  {
+    "question": "What are the two steps in the BERT framework?",
+    "expected_source": "BERT-arxiv.pdf",
+    "expected_keywords": [
+      "pre-training",
+      "fine-tuning",
+      "downstream",
+      "tasks"
+    ]
+  },
+  {
+    "question": "How does RAG combine parametric and non-parametric memory?",
+    "expected_source": "RAG-NLP.pdf",
+    "expected_keywords": [
+      "parametric",
+      "non-parametric",
+      "retrieval",
+      "generator",
+      "memory"
+    ]
+  },
+  {
+    "question": "What retriever does the RAG paper use and how does it retrieve documents?",
+    "expected_source": "RAG-NLP.pdf",
+    "expected_keywords": [
+      "DPR",
+      "Dense Passage Retrieval",
+      "MIPS",
+      "maximum inner product"
+    ]
+  },
+  {
+    "question": "What is the difference between RAG-Sequence and RAG-Token models?",
+    "expected_source": "RAG-NLP.pdf",
+    "expected_keywords": [
+      "RAG-Sequence",
+      "RAG-Token",
+      "document",
+      "marginalize"
+    ]
+  },
+  {
+    "question": "What problem does ColBERT solve that single-vector retrieval cannot?",
+    "expected_source": "ColBERT.pdf",
+    "expected_keywords": [
+      "late interaction",
+      "contextualized",
+      "token-level",
+      "single vector"
+    ]
+  },
+  {
+    "question": "How does ColBERT's late interaction mechanism work?",
+    "expected_source": "ColBERT.pdf",
+    "expected_keywords": [
+      "MaxSim",
+      "late interaction",
+      "query encoder",
+      "document encoder"
+    ]
+  },
+  {
+    "question": "What are the efficiency advantages of ColBERT over cross-encoders?",
+    "expected_source": "ColBERT.pdf",
+    "expected_keywords": [
+      "precompute",
+      "offline",
+      "re-ranking",
+      "cross-encoder",
+      "efficient"
+    ]
+  }
+]
